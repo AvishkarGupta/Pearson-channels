@@ -4,7 +4,7 @@ import ExamPrep from "./pages/ExamPrep";
 import AiTutor from "./pages/AiTutor";
 import StudyGuides from "./pages/StudyGuides";
 import Textbook from "./pages/Textbook";
-import Flashcards from "./pages/Flashcards";
+import Flashcards from "./pages/FlashCards";
 import Explore from "./pages/Explore";
 import TryApp from "./pages/TryApp";
 
