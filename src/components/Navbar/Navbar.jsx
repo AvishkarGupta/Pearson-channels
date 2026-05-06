@@ -48,7 +48,7 @@ function Navbar() {
         />
 
         <img
-          src="../../../public/svg/navbar/BigSearchIcon.svg"
+          src="/public/svg/navbar/BigSearchIcon.svg"
           alt="search"
           className="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 pointer-events-none"
         />
