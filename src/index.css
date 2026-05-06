@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tailwind tokens */
+@theme {
+  --color-bg:white;
+  --color-text:black;
+  --color-main:white;
+  --color-primary:#272299;
+  --color-secondary:#e8e8e8;
+  --color-accent:#272439;
+  --color-muted:#b9b9b9;
+  --color-active:#c1bfff;
+}
+
+/* Light */
+:root {
+  --color-bg:white;
+  --color-text:black;
+  --color-main:white;
+  --color-primary:#272299;
+  --color-secondary:#e8e8e8;
+  --color-accent:#272439;
+  --color-muted:#b9b9b9;
+  --color-active:#c1bfff;
+}
+
+/* Dark */
+.dark {
+  --color-bg:#100c24;
+  --color-text:white;
+  --color-main:#090714;
+  --color-accent:#272439;
+}
