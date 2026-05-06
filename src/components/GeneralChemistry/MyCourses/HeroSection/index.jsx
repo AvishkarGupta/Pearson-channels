@@ -16,7 +16,7 @@ function HeroSection() {
 
         {/* Tutor info */}
         <div className='relative z-10 mt-2 flex gap-2 items-center'>
-          <img className='w-10 h-10 rounded-full' src="../../../../../public/images/tutor-profile/jules-bruno.jpg" alt="tutor" />
+          <img className='w-10 h-10 rounded-full' src="images/tutor-profile/jules-bruno.jpg" alt="tutor" />
           <p className='font-medium text-white'>With <span className='text-active underline'>Jules Bruno</span></p>
         </div>
 
